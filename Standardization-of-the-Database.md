@@ -1,6 +1,8 @@
 The following statements must be executed on an empty database file (.db) to prepare it for INSERTion and SELECTion:
 
-`CREATE TABLE recipes (
+```sql
+
+CREATE TABLE recipes (
 name TEXT PRIMARY KEY,
 directions TEXT,
 serves INT);
@@ -11,7 +13,8 @@ ingredient TEXT,
 ingredientFg TEXT,
 ingredientUnit TEXT,
 ingredientQty NUMERIC(7,2),
-PRIMARY KEY(recipe, ingredient));`
+PRIMARY KEY(recipe, ingredient));
+```
 
 Ideally, the program will be able to detect when groc.db is missing. It will create groc.db and execute the above statements.
 
