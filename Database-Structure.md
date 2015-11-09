@@ -1,3 +1,5 @@
+## Database Structure
+
 The following statements must be executed on an empty database file (.db) to prepare it for INSERTion and SELECTion:
 
 ```sql
