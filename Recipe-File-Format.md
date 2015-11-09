@@ -1,5 +1,3 @@
-## Recipe File Format
-
 All recipe files must conform to the following format:
 
 ```
